@@ -1,0 +1,73 @@
+/* IndexPage.css */
+
+.index-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    width: 100%;
+    background-color: #2c3e50; /* Dark background for the entire page */
+    color: #ecf0f1; /* Light text color for better contrast */
+  }
+  
+  .hero-section {
+    text-align: center;
+    margin-bottom: 40px;
+    width: 100%;
+  }
+  
+  .hero-section h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+  }
+  
+  .hero-section p {
+    font-size: 1.5em;
+    margin-bottom: 20px;
+  }
+  
+  .join-button {
+    margin-bottom: 20px;
+  }
+  
+  .counter {
+    font-size: 2em;
+    font-weight: bold;
+    color: #007AFF;
+  }
+  
+  .table-header {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 10px;
+    font-size: 13px;
+    font-weight: bold;
+    background-color: #34495e;
+    color: #ecf0f1;
+    border-radius: 5px;
+  }
+  
+  .table-header-right {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .section {
+    width: 100%;
+  }
+  
+  .cell-link {
+    width: 100%;
+  }
+  
+  .footer {
+    margin-top: 20px;
+    padding: 10px;
+    text-align: center;
+    background-color: #34495e;
+    color: #ecf0f1;
+    width: 100%;
+    border-radius: 5px;
+  }
+  
